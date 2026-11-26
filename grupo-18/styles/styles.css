@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #17132D;
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #25213B;
+    font-size: 18px;
+}
+
+.navegacion a {
+    background-color: #1ED760;
+    color: #17132D;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.navegacion a:hover {
+    background-color: #18B950;
+}
+
+.card {
+    flex: 1;
+    min-height: 0;
+    padding: 24px;
+}
+
+.portada {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+h1 {
+    font-size: 48px;
+    color: #1ED760;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 24px;
+}
+
+.descripcion {
+    font-size: 24px;
+}
+
+.integrantes {
+    margin-top: 10px;
+}
+
+.integrantes p {
+    font-size: 24px;
+}
+
+.curso {
+    font-size: 18px;
+    color: #BDB9CE;
+}
