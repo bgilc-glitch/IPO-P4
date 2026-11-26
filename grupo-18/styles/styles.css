@@ -80,3 +80,52 @@ h2 {
     font-size: 18px;
     color: #BDB9CE;
 }
+
+/* Diapositiva 2 */
+
+.presentacion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.presentacion h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.proyecto {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo-proyecto {
+    text-align: center;
+}
+
+.logo-proyecto img {
+    width: 250px;
+    border-radius: 25px;
+}
+
+.pact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.tarea, .pact-item {
+    background-color: #25213B;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.proyecto h2 {
+    color: #1ED760;
+}
+
+.proyecto p {
+    font-size: 24px;
+}
