@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>8. De Figma a CSS - Playlistflow</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+        <link rel="stylesheet" href="styles/styles.css">
+    </head>
+    <body>
+
+        <nav class="navegacion">
+            <a href="07-html.html">← Anterior</a>
+            <span>Grupo 18 · 8 / 11</span>
+            <a href="09-css-fragmento.html">Siguiente →</a>
+        </nav>
+
+        <main class="card slide">
+
+            <header class="slide-header">
+                <h1>8. De Figma a CSS</h1>
+                <p class="slide-subtitulo">Tipografía y paleta de colores de Playlistflow</p>
+            </header>
+
+            <section class="dos-columnas">
+
+                <div class="columna-izq">
+                    <article class="bloque">
+                        <h2>Tipografía: Inter</h2>
+                        <p>Fuente sans-serif limpia y legible sobre fondos oscuros:</p>
+
+                        <div class="pesos-lista">
+                            <div class="peso-item">
+                                <span class="peso-tag">Bold · 700</span>
+                                <span>Logo <em>Playlistflow</em> y título de playlist</span>
+                            </div>
+                            <div class="peso-item">
+                                <span class="peso-tag">SemiBold · 600</span>
+                                <span>Subtítulos de sección y títulos de canción</span>
+                            </div>
+                            <div class="peso-item">
+                                <span class="peso-tag">Regular · 400</span>
+                                <span>Menú lateral, botones, artista y duración</span>
+                            </div>
+                        </div>
+
+                        <div class="tipografia-muestra">
+                            <span class="muestra-titulo">Roadtrip 2026</span>
+                            <span class="muestra-texto">Inter · 3 canciones · 9:05 min</span>
+                        </div>
+                    </article>
+
+                    <article class="bloque">
+                        <h2>Paleta de colores (Dark Mode)</h2>
+                        <p>Escala monocromática para dar protagonismo a las portadas:</p>
+
+                        <div class="paleta-grid">
+                            <div class="color-card">
+                                <div class="muestra" style="background-color: #1E1E1E;"></div>
+                                <div class="color-info">
+                                    <strong>#1E1E1E</strong>
+                                    <span>Fondo principal y texto en buscador</span>
+                                </div>
+                            </div>
+
+                            <div class="color-card">
+                                <div class="muestra" style="background-color: #545454;"></div>
+                                <div class="color-info">
+                                    <strong>#545454</strong>
+                                    <span>Barras, menú, botones y tarjetas</span>
+                                </div>
+                            </div>
+
+                            <div class="color-card">
+                                <div class="muestra" style="background-color: #FFFFFF;"></div>
+                                <div class="color-info">
+                                    <strong>#FFFFFF</strong>
+                                    <span>Textos principales y barra de búsqueda</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <article class="bloque codigo-bloque">
+                    <h2>Código CSS para reproducirlo</h2>
+                    <pre class="css-code"><code><span class="tok-com">/* Tipografía Inter desde Google Fonts */</span>
+<span class="tok-sel">@import</span> <span class="tok-val">url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap')</span>;
+
+<span class="tok-com">/* Paleta de Figma en variables CSS */</span>
+<span class="tok-sel">:root</span> {
+  <span class="tok-prop">--bg-fondo</span>: <span class="tok-val">#1E1E1E</span>;
+  <span class="tok-prop">--bg-gris</span>: <span class="tok-val">#545454</span>;
+  <span class="tok-prop">--color-blanco</span>: <span class="tok-val">#FFFFFF</span>;
+}
+
+<span class="tok-sel">body</span> {
+  <span class="tok-prop">font-family</span>: <span class="tok-val">'Inter', sans-serif</span>;
+  <span class="tok-prop">background-color</span>: <span class="tok-val">var(--bg-fondo)</span>;
+  <span class="tok-prop">color</span>: <span class="tok-val">var(--color-blanco)</span>;
+}
+
+<span class="tok-sel">h1</span> { <span class="tok-prop">font-size</span>: <span class="tok-val">2rem</span>; <span class="tok-prop">font-weight</span>: <span class="tok-val">700</span>; }
+<span class="tok-sel">.track-title</span> { <span class="tok-prop">font-weight</span>: <span class="tok-val">600</span>; }
+<span class="tok-sel">.track-artist</span> { <span class="tok-prop">font-size</span>: <span class="tok-val">0.875rem</span>; <span class="tok-prop">font-weight</span>: <span class="tok-val">400</span>; }
+
+<span class="tok-sel">.topbar, .sidebar, .track-card, .btn</span> {
+  <span class="tok-prop">background-color</span>: <span class="tok-val">var(--bg-gris)</span>;
+  <span class="tok-prop">color</span>: <span class="tok-val">var(--color-blanco)</span>;
+}
+
+<span class="tok-sel">.search-bar</span> {
+  <span class="tok-prop">background-color</span>: <span class="tok-val">var(--color-blanco)</span>;
+  <span class="tok-prop">color</span>: <span class="tok-val">var(--bg-fondo)</span>;
+}</code></pre>
+                </article>
+
+            </section>
+
+        </main>
+
+    </body>
+</html>
+
