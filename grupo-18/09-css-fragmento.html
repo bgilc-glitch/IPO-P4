@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>9. Fragmento de CSS - IPO</title>
+        <link rel="stylesheet" href="styles/styles.css">
+    </head>
+    <body>
+
+        <nav class="navegacion">
+            <a href="08-figma-a-css.html">← Anterior</a>
+            <span>9 / 11</span>
+            <a href="10-dificultades.html">Siguiente →</a>
+        </nav>
+
+        <main class="card figma-css">
+
+            <h1>9. Fragmento de CSS</h1>
+
+            <div class="contenido-figma">
+
+                <div class="info-figma">
+
+                    <div class="caja-figma">
+                        <h2>Elemento y selector</h2>
+                        <p>
+                            <strong>Elemento:</strong> fila de cada canción en
+                            <em>Resultado de búsqueda</em>.
+                        </p>
+                        <p class="nota-css">
+                            <strong>Selector de clase (<code>.cancion</code>):</strong>
+                            se usa una clase porque este bloque se repite en todas
+                            las canciones de la lista.
+                        </p>
+                    </div>
+
+                    <div class="caja-figma">
+                        <h2>HTML al que se aplica</h2>
+                        <pre><code>&lt;li class="cancion"&gt;
+    &lt;img src="estopa.jpg" alt="Portada"&gt;
+    &lt;h3&gt;Tragicomedia&lt;/h3&gt;
+    &lt;p&gt;Estopa&lt;/p&gt;
+    &lt;button&gt;Añadir&lt;/button&gt;
+&lt;/li&gt;</code></pre>
+                    </div>
+
+                </div>
+
+                <div class="caja-figma codigo-css">
+                    <h2>Fragmento de CSS (10 líneas)</h2>
+                    <pre><code>.cancion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #545454;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}</code></pre>
+                    <p class="nota-css">
+                        Alinea la portada, el título, el artista y el botón
+                        «Añadir» en fila horizontal con la paleta de Figma.
+                    </p>
+                </div>
+
+            </div>
+
+        </main>
+
+    </body>
+</html>
