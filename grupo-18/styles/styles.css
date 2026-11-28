@@ -17,7 +17,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 30px;
+    padding: 8px 20px;
     background-color: #25213B;
     font-size: 18px;
 }
@@ -27,7 +27,7 @@ body {
     color: #17132D;
     text-decoration: none;
     font-weight: bold;
-    padding: 10px 20px;
+    padding: 8px 15px;
     border-radius: 8px;
 }
 
@@ -38,8 +38,10 @@ body {
 .card {
     flex: 1;
     min-height: 0;
-    padding: 24px;
+    padding: 12px;
 }
+
+/* Diapositiva 1 */
 
 .portada {
     display: flex;
@@ -47,33 +49,25 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    gap: 15px;
+    gap: 8px;
 }
 
 h1 {
-    font-size: 48px;
+    font-size: 40px;
     color: #1ED760;
 }
 
 h2 {
     font-size: 24px;
-    margin-bottom: 10px;
+    margin-bottom: 5px;
 }
 
-.subtitulo {
-    font-size: 24px;
-}
-
-.descripcion {
+.subtitulo, .descripcion, .integrantes p {
     font-size: 24px;
 }
 
 .integrantes {
-    margin-top: 10px;
-}
-
-.integrantes p {
-    font-size: 24px;
+    margin-top: 5px;
 }
 
 .curso {
@@ -86,18 +80,18 @@ h2 {
 .presentacion {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: safe center;
 }
 
 .presentacion h1 {
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom: 8px;
 }
 
 .proyecto {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 15px;
 }
 
 .logo-proyecto {
@@ -105,29 +99,105 @@ h2 {
 }
 
 .logo-proyecto img {
-    width: 250px;
-    border-radius: 25px;
+    width: 10vw;
+    max-width: 250px;
+    border-radius: 20px;
+}
+
+.logo-proyecto h2 {
+    font-size: 18px;
+}
+
+.contenido-proyecto {
+    flex: 1;
+    min-width: 0;
 }
 
 .pact {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 15px;
+    gap: 8px;
 }
 
 .tarea, .pact-item {
     background-color: #25213B;
-    padding: 15px;
+    padding: 8px;
     border-radius: 12px;
-    margin-bottom: 10px;
+    margin-bottom: 5px;
+}
+
+.proyecto .tarea,
+.proyecto .pact-item {
+    padding: 5px;
+    margin-bottom: 0;
 }
 
 .proyecto h2 {
+    font-size: 20px;
     color: #1ED760;
+    margin-bottom: 3px;
 }
 
 .proyecto p {
     font-size: 24px;
+    line-height: 1;
+    margin-bottom: 0;
+}
+
+/* Diapositiva 3 */
+
+.aplicaciones {
+    display: flex;
+    gap: 10px;
+    text-align: center;
+}
+
+.aplicaciones div {
+    flex: 1;
+}
+
+.aplicaciones img {
+    height: 10vh;
+    margin-bottom: 5px;
+}
+
+.pact-item p {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.pact-item h2 {
+    color: #1ED760;
+}
+
+/* Diapositiva 4 */
+
+.sketches {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+    text-align: center;
+}
+
+.sketches .pact-item {
+    padding: 5px;
+    margin: 0;
+}
+
+.sketches h2 {
+    font-size: 18px;
+}
+
+.sketches img {
+    width: 100%;
+    height: 23vh;
+    object-fit: contain;
+}
+
+.texto-sketch {
+    font-size: 18px;
+    text-align: center;
+    margin-top: 5px;
 }
 
 /* Diapositivas 8 y 9 */
