@@ -200,79 +200,77 @@ h2 {
     margin-top: 5px;
 }
 
-/* Diapositivas 8 y 9 */
+/* Diapositivas 8, 9, 10 y 11 */
 
-.figma-css {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+.figma-css .pact-item {
+    padding: 12px 14px;
+    margin-bottom: 0;
 }
 
-.figma-css h1 {
-    text-align: center;
-    margin-bottom: 25px;
+.figma-css .pact-item h2 {
+    font-size: 20px;
+    margin-bottom: 6px;
 }
 
-.contenido-figma {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+.figma-css .pact-item p,
+.figma-css .pact-item li {
+    font-size: 18px;
+    line-height: 1.35;
+    margin-bottom: 0;
 }
 
 .info-figma {
     display: flex;
     flex-direction: column;
-    gap: 15px;
-}
-
-.caja-figma {
-    background-color: #25213B;
-    padding: 20px;
-    border-radius: 12px;
-}
-
-.caja-figma h2 {
-    color: #1ED760;
-}
-
-.caja-figma p {
-    font-size: 20px;
-    line-height: 1.4;
+    gap: 8px;
 }
 
 .colores {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    margin-top: 10px;
+    gap: 8px;
+    margin-top: 6px;
 }
 
 .color-item {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
 }
 
 .cuadro-color {
-    width: 32px;
-    height: 32px;
+    width: 24px;
+    height: 24px;
     border-radius: 6px;
     border: 2px solid #BDB9CE;
     flex-shrink: 0;
 }
 
-.caja-figma pre {
+.figma-css pre {
     background-color: #17132D;
-    padding: 16px;
+    padding: 10px 12px;
     border-radius: 8px;
-    font-size: 16px;
-    line-height: 1.5;
+    font-size: 14px;
+    line-height: 1.35;
     overflow-x: auto;
-    margin-top: 10px;
+    margin-top: 6px;
 }
 
-.nota-css {
-    margin-top: 14px;
+.figma-css .nota-css {
+    margin-top: 8px;
+}
+
+.tres-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+}
+
+.figma-css ul {
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 /* Diapositivas 5, 6 y 7 */
@@ -532,27 +530,4 @@ h2 {
     max-width: 100%;
     max-height: 270px;
     display: block;
-}
-
-/* Diapositiva 10 */
-
-.tres-columnas {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-/* Diapositiva 11 */
-
-.caja-figma ul {
-    margin-top: 10px;
-    padding-left: 22px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.caja-figma li {
-    font-size: 20px;
-    line-height: 1.4;
 }
